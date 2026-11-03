@@ -1,0 +1,5 @@
+rep_number,start_time_seconds,bottom_time_seconds,end_time_seconds,minimum_left_knee_angle_deg,minimum_right_knee_angle_deg,review_required
+1,0.36,1.44,2.64,53.00728665207883,27.716592832324594,True
+2,4.12,5.16,6.28,50.480815256480334,29.593263404949727,True
+3,7.68,8.64,9.88,53.39928826504678,30.727617960041375,True
+4,11.32,12.28,13.6,52.15638366270958,29.761085628688452,True

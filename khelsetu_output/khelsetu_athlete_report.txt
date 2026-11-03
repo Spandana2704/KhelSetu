@@ -1,0 +1,65 @@
+KHELSETU - ATHLETE SQUAT ANALYSIS REPORT
+=============================================
+Generated: 2026-10-28 00:27
+
+1. SESSION SUMMARY
+-------------------------
+Frames analyzed: 350
+Detected squat repetitions: 4
+
+2. REPETITION MEASUREMENTS
+------------------------------
+Rep 1:
+  Start time: 0.36 s
+  Bottom time: 1.44 s
+  End time: 2.64 s
+  Minimum left knee angle: 53.0 degrees
+  Minimum right knee angle: 27.7 degrees
+  Measurement review required: True
+
+Rep 2:
+  Start time: 4.12 s
+  Bottom time: 5.16 s
+  End time: 6.28 s
+  Minimum left knee angle: 50.5 degrees
+  Minimum right knee angle: 29.6 degrees
+  Measurement review required: True
+
+Rep 3:
+  Start time: 7.68 s
+  Bottom time: 8.64 s
+  End time: 9.88 s
+  Minimum left knee angle: 53.4 degrees
+  Minimum right knee angle: 30.7 degrees
+  Measurement review required: True
+
+Rep 4:
+  Start time: 11.32 s
+  Bottom time: 12.28 s
+  End time: 13.60 s
+  Minimum left knee angle: 52.2 degrees
+  Minimum right knee angle: 29.8 degrees
+  Measurement review required: True
+
+3. MEASUREMENT QUALITY
+---------------------------
+Frames requiring left-right difference review: 209/350 (59.7%)
+Frames missing left knee angles: 0
+Frames missing right knee angles: 0
+Left median minimum visibility: 0.992
+Right median minimum visibility: 0.920
+
+4. OUTPUT FILES
+--------------------
+Knee angle plot: knee_angle_plot.png
+Repetition plot: squat_repetition_plot.png
+Repetition data: squat_repetition_summary.csv
+Frame measurements: squat_angles.csv
+
+5. IMPORTANT LIMITATIONS
+---------------------------
+This is an experimental 2D pose-analysis prototype.
+Visibility scores do not guarantee landmark accuracy.
+Angle differences are review flags, not proof of incorrect form.
+Camera perspective and overlapping limbs may affect measurements.
+Do not use this report as a medical or definitive coaching assessment.
